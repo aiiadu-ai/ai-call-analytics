@@ -6,6 +6,10 @@ AI transcribes every customer call, scores it by mood and topic, and stores the 
 
 **Result:** about 28 seconds per call, 8/8 correct on the test set.
 
+[Demo video](https://youtu.be/et9rFiuzcEg) · [Bonus: phone intake and call factory](https://youtu.be/two6kVOss5I)
+
+![Karline call analytics: architecture](docs/architecture.png)
+
 ## How it works
 
 ```mermaid
